@@ -15,7 +15,7 @@
     "@astrojs/vercel": "^8.2.1",
     "@tailwindcss/vite": "^4.1.11",
     "@types/react": "^19.1.8",
-    "astro": "^5.11.0",
+    "astro": "^6.4.6",
     "solid-js": "^1.9.7",
     "tailwindcss": "^4.1.11"
   },
